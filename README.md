@@ -1,4 +1,4 @@
-## Hi, I'm Taylor 👋
+## Hi, I'm Taylor
 
 Data Science student at **NJIT** building ML and analytics projects, from SQL product analytics to time-series forecasting research.
 
